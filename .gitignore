@@ -1,0 +1,28 @@
+# --- Python & Jupyter ---
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints
+.virtualenv/
+venv/
+env/
+
+# --- Data & Large Files ---
+# Ignore large datasets and CSVs (keep the repo light)
+*.csv
+*.json
+*.zip
+*.tar.gz
+
+# --- Deep Learning Specifics ---
+# Ignore saved models and weights (usually too big for GitHub)
+*.h5
+*.model
+*.pth
+*.pkl
+*.pb
+/saved_model/
+
+# --- OS Specific ---
+.DS_Store
+Thumbs.db
